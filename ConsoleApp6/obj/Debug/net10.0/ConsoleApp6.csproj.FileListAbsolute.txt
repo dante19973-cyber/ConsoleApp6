@@ -1,0 +1,14 @@
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.exe
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.deps.json
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.runtimeconfig.json
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.dll
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.pdb
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.AssemblyInfoInputs.cache
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.AssemblyInfo.cs
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.csproj.CoreCompileInputs.cache
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.dll
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\refint\ConsoleApp6.dll
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.pdb
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.genruntimeconfig.cache
+C:\Users\ALEX\RiderProjects\ConsoleApp6\ConsoleApp6\obj\Debug\net10.0\ref\ConsoleApp6.dll
